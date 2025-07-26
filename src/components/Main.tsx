@@ -1,13 +1,13 @@
-import AboutMe from "./tab_aboutme/AboutMe.tsx";
-import StarWars from "./tab_starwars/StarWars.tsx";
-import Contact from "./tab_contact/Contact.tsx";
-import {navItems} from "../utils/Constants.ts";
-import Home from "./tab_home/Home.tsx";
+import Home from "./Home.tsx";
+import AboutMe from "./AboutMe.tsx";
+import StarWars from "./StarWars.tsx";
+import Contact from "./Contact.tsx";
+import {navItems} from "../utils/constants.ts";
+import {SWContext} from "../utils/context.ts";
 import {useContext} from "react";
-import {ProjectContext} from "../utils/Context.ts";
 
 const Main = () => {
-    const {page} = useContext(ProjectContext);
+    const {page} = useContext(SWContext);
 
     switch (page) {
         case navItems[1]:
@@ -19,6 +19,6 @@ const Main = () => {
         default:
             return <Home/>;
     }
-};
+}
 
 export default Main;

@@ -1,17 +1,4 @@
-import type {FormEvent} from "react";
-
-export interface SWContextValues {
+export interface SWContextValue{
     page: string,
-    changePage: (page: string) => void,
-}
-
-export interface SWContactFormValues {
-    handleSubmit: (e: ?FormEvent<HTMLFormElement>) => void,
-    planets: Planet[],
-    planet: Planet,
-}
-
-export type Planet = {
-    id: string,
-    name: string,
+    changePage: (page: string) => void
 }

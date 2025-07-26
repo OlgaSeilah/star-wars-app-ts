@@ -1,19 +1,17 @@
+import Button from "./ui/Button.tsx";
 import {useContext} from "react";
-import {ProjectContext} from "../utils/Context.ts";
+import {SWContext} from "../utils/context.ts";
 
 interface NavItemProps {
-    itemTitle: string;
-    key: string
+    itemTitle: string,
 }
 
 const NavItem = ({itemTitle}: NavItemProps) => {
-
-    const {changePage} = useContext(ProjectContext);
+    const {changePage} = useContext(SWContext);
 
     return (
-        <li onClick={() => changePage(itemTitle)} className="bg-red-color border-black border-2 rounded-md px-3
-        py-2 cursor-pointer hover:bg-red-500 hover:text-white">{itemTitle}</li>
-    );
-};
+        <Button callback={() => changePage(itemTitle)}>{itemTitle}</Button>
+    )
+}
 
 export default NavItem;
