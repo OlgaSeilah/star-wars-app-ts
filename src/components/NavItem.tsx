@@ -12,7 +12,7 @@ const NavItem = ({itemTitle}: NavItemProps) => {
     const {hero} = useContext(SWContext);
 
     return (
-        <NavLink to={`${itemTitle}/${hero}`}><Button>{itemTitle}</Button></NavLink>
+        <NavLink to={`/${itemTitle}/${hero}`}><Button>{itemTitle}</Button></NavLink>
     )
 }
 
