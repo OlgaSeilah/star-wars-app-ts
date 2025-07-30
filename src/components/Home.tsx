@@ -4,7 +4,7 @@ import OpeningCrawl from "./OpeningCrawl.tsx";
 
 const Home = () => {
     return (
-        <main className="clear-both">
+        <main>
             <Hero/>
             <DreamTeam/>
             <OpeningCrawl/>

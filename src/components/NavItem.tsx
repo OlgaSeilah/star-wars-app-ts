@@ -1,19 +1,15 @@
-import {useContext} from "react";
-import {ProjectContext} from "../utils/Context.ts";
+import Button from "./ui/Button.tsx";
+import {NavLink} from "react-router";
 
 interface NavItemProps {
-    itemTitle: string;
-    key: string
+    itemTitle: string,
 }
 
 const NavItem = ({itemTitle}: NavItemProps) => {
 
-    const {changePage} = useContext(ProjectContext);
-
     return (
-        <li onClick={() => changePage(itemTitle)} className="bg-red-color border-black border-2 rounded-md px-3
-        py-2 cursor-pointer hover:bg-red-500 hover:text-white">{itemTitle}</li>
-    );
-};
+        <NavLink to={`${itemTitle}`}><Button>{itemTitle}</Button></NavLink>
+    )
+}
 
 export default NavItem;
